@@ -21,8 +21,8 @@ from rcl_interfaces.msg import SetParametersResult
 import sys
 import os
 import numpy as np
-import sounddevice as sd
 from piper.voice import PiperVoice
+import sounddevice as sd
 
 from pathlib import Path
 import urllib.request
